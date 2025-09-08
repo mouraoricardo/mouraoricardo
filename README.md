@@ -109,7 +109,7 @@ I'm passionate about the intersection of technology leadership and business stra
 
 **Professional Networks:**
 - [LinkedIn](https://www.linkedin.com/in/ricardo-mourao-digital-transformation/)
-- [Email](mailto:ricardo.mourao@carris.pt) (Professional inquiries)
+
 
 ---
 
